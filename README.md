@@ -166,6 +166,6 @@ Add a license of your choice (for example MIT) by creating a `LICENSE` file in t
 
 ## 🙋 Author
 
-**<Your Name>** – [GitHub](https://github.com/<your-username>)
+**Thirumurugan B** – [https://github.com/thirumurugan-1911]
 
 If you found this project helpful, consider giving it a ⭐.
